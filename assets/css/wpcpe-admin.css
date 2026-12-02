@@ -1,0 +1,632 @@
+/**
+ * Holdcrate — Admin Styles
+ * Follows the same design system as WPC Gift Cards
+ *
+ * @package WPC_Pre_Orders
+ */
+
+/* === Product Data Tab Icon === */
+#woocommerce-product-data ul.wc-tabs li.wpcpe_pre_order_options a::before {
+	font-family: Dashicons;
+	content: "\f174";
+}
+
+/* === Settings Wrap === */
+.wpcpe-wrap {
+	max-width: 960px;
+	margin: 20px auto;
+}
+
+/* === Header === */
+.wpcpe-settings-header {
+	background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+	border-radius: 12px 12px 0 0;
+	padding: 24px 32px;
+	margin-bottom: 0;
+	color: #fff;
+}
+
+.wpcpe-settings-header-inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+}
+
+.wpcpe-settings-header-inner .notice,
+.wpcpe-settings-header-inner .updated {
+	display: none !important;
+}
+
+.wpcpe-header-left {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.wpcpe-logo {
+	width: 60px;
+	height: 60px;
+	background: rgba(255, 255, 255, .2);
+	border-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.wpcpe-logo svg {
+	width: 32px;
+	height: 32px;
+	stroke: #fff;
+	fill: none;
+}
+
+.wpcpe-settings-header h1 {
+	color: #fff;
+	font-size: 22px;
+	font-weight: 800;
+	margin: 0 0 4px;
+	padding: 0;
+	line-height: 1.2;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.wpcpe-settings-header h1 .premium {
+	background: #e11d48;
+	color: #fff;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 2px 6px;
+	border-radius: 4px;
+	text-transform: uppercase;
+	letter-spacing: .5px;
+}
+
+.wpcpe-tagline {
+	color: rgba(255, 255, 255, .65);
+	font-size: 13px;
+	margin: 0;
+}
+
+.wpcpe-header-actions {
+	display: flex;
+	gap: 8px;
+}
+
+/* === Navigation === */
+.wpcpe-admin-nav {
+	background: #fff;
+	border-bottom: 2px solid #e5e7eb;
+	border-top: 0;
+	border-radius: 0 0 12px 12px;
+	padding: 0 24px;
+	margin-bottom: 24px;
+}
+
+.wpcpe-nav-container {
+	display: flex;
+	gap: 0;
+}
+
+.wpcpe-nav-item {
+	position: relative;
+	padding: 15px 24px;
+	text-decoration: none;
+	color: #64748b;
+	font-weight: 600;
+	transition: all 0.3s ease;
+	font-size: 14px;
+	outline: none !important;
+	box-shadow: none !important;
+	border-bottom: none;
+}
+
+.wpcpe-nav-item::after {
+	content: '';
+	position: absolute;
+	bottom: 0;
+	left: 50%;
+	width: 0;
+	height: 3px;
+	background: #10b981;
+	transition: all 0.3s ease;
+	transform: translateX(-50%);
+}
+
+.wpcpe-nav-item:hover {
+	color: #10b981 !important;
+}
+
+.wpcpe-nav-item:hover::after,
+.wpcpe-nav-item.active::after {
+	width: 100%;
+}
+
+.wpcpe-nav-item.active {
+	color: #10b981 !important;
+	background: #f8fafc;
+}
+
+/* === Cards === */
+.wpcpe-card {
+	background: #fff;
+	border: 1px solid #e5e7eb;
+	border-radius: 12px;
+	padding: 24px;
+	margin-bottom: 20px;
+}
+
+.wpcpe-card-title {
+	margin: 0 0 4px;
+	font-size: 17px;
+	font-weight: 700;
+	color: #1f2937;
+}
+
+.wpcpe-card-desc {
+	margin: 0 0 20px;
+	color: #6b7280;
+	font-size: 13px;
+}
+
+/* === Page content area === */
+.wpcpe-page-content {
+	margin-top: 0;
+}
+
+/* === Form Table (settings page) === */
+.wpcpe-card .form-table tr {
+	border-bottom: 1px solid #f3f4f6;
+}
+
+.wpcpe-card .form-table tr:last-child {
+	border-bottom: none;
+}
+
+.wpcpe-card .form-table th {
+	font-size: 13px;
+	font-weight: 500;
+	padding-left: 0;
+}
+
+/* === Submit Row === */
+.wpcpe-submit-row {
+	margin-top: 28px;
+}
+
+.wpcpe-submit-row .button-primary {
+	background: #10b981 !important;
+	border: none !important;
+	padding: 12px 40px !important;
+	height: auto !important;
+	font-weight: 700 !important;
+	border-radius: 8px !important;
+	font-size: 14px !important;
+	font-family: inherit !important;
+	box-shadow: 0 4px 6px -1px rgba(99, 102, 241, .2) !important;
+	transition: all .2s !important;
+	cursor: pointer;
+}
+
+.wpcpe-submit-row .button-primary:hover {
+	background: #059669 !important;
+	transform: translateY(-1px) !important;
+	box-shadow: 0 6px 12px -1px rgba(99, 102, 241, .3) !important;
+}
+
+/* === Product Panel Styles === */
+.wpcpe-product-panel .options_group {
+	padding: 12px 0;
+}
+
+.wpcpe-product-panel .form-field {
+	padding: 8px 12px;
+}
+
+.wpcpe-product-panel .form-field label {
+	width: 160px;
+}
+
+.wpcpe-released-notice .wpcpe-td {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	background: #f0fdf4;
+	border: 1px solid #bbf7d0;
+	border-radius: 6px;
+	padding: 10px 14px;
+}
+
+.wpcpe-released-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	background: #dcfce7;
+	color: #166534;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 2px 8px;
+	border-radius: 4px;
+	white-space: nowrap;
+	flex-shrink: 0;
+}
+
+.wpcpe-released-hint {
+	color: #166534;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+/* === 2-column table layout for product panel === */
+.wpcpe-options-group {
+	padding: 0 !important;
+}
+
+.wpcpe-row {
+	display: flex;
+	align-items: baseline;
+	gap: 12px;
+	padding: 8px 12px;
+	border-bottom: 1px solid #f0f0f0;
+}
+
+.wpcpe-row:last-child {
+	border-bottom: none;
+}
+
+.wpcpe-th {
+	flex-shrink: 0;
+	width: 160px;
+	font-size: 12px;
+	color: #1e293b;
+	padding-top: 2px;
+}
+
+.wpcpe-td {
+	flex: 1;
+	min-width: 0;
+}
+
+.wpcpe-td input[type="text"],
+.wpcpe-td input[type="datetime-local"],
+.wpcpe-td textarea {
+	display: block;
+	width: 100%;
+	max-width: 320px;
+	float: none !important;
+}
+
+.wpcpe-td textarea {
+	display: block;
+	width: 100%;
+	max-width: 480px;
+	resize: vertical;
+}
+
+.wpcpe-desc {
+	display: block;
+	font-size: 12px;
+	color: #6b7280;
+	margin-top: 4px;
+	line-height: 1.5;
+}
+
+.wpcpe-desc--muted {
+	color: #9ca3af;
+}
+
+.wpcpe-field-if-enabled {
+	transition: opacity .2s;
+}
+
+/* Fields-if-enabled wraps rows directly — no extra padding */
+.wpcpe-fields-if-enabled {
+	width: 100%;
+}
+
+.wpcpe-btn-release {
+	background: #10b981 !important;
+	color: #fff !important;
+	border-color: #10b981 !important;
+}
+
+.wpcpe-btn-release:hover {
+	background: #059669 !important;
+	border-color: #059669 !important;
+}
+
+/* === Variation settings (woovr-style) === */
+.wpcpe-variation-settings {
+	margin: 1em 0;
+}
+
+/* Badge injected into variation h3 header by JS */
+.wpcpe-var-badge {
+	display: inline-block;
+	vertical-align: middle;
+	margin-left: 8px;
+	padding: 1px 7px;
+	background: #fef3c7;
+	color: #92400e;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 400;
+	line-height: 1.6;
+}
+
+.wpcpe-variation-settings > label {
+	display: block;
+}
+
+.wpcpe-variation-wrap {
+	padding: 0 12px;
+	margin-top: 10px;
+	background-color: #fafafa;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	position: relative;
+}
+
+.wpcpe-variation-wrap::before {
+	content: '';
+	display: block;
+	width: 10px;
+	height: 10px;
+	background-color: #fafafa;
+	border-width: 1px 0 0 1px;
+	border-style: solid;
+	border-color: #8c8f94;
+	transform: rotate(45deg);
+	position: absolute;
+	top: -6px;
+	left: 15px;
+}
+
+.wpcpe-variation-wrap .form-field label {
+	float: none !important;
+	width: auto !important;
+	margin-right: 8px;
+	font-weight: 600;
+}
+
+.wpcpe-variation-wrap .form-field input[type="datetime-local"],
+.wpcpe-variation-wrap .form-field input[type="text"] {
+	max-width: 240px;
+}
+
+/* Variation released notice inside wrap */
+.wpcpe-var-released-notice {
+	margin: 10px 0 4px;
+}
+
+/* Variation release button */
+.wpcpe-btn-release-variation {
+	background: #10b981 !important;
+	color: #fff !important;
+	border-color: #10b981 !important;
+}
+
+.wpcpe-btn-release-variation:hover {
+	background: #059669 !important;
+	border-color: #059669 !important;
+}
+
+/* Radio mode selector */
+.wpcpe-radio-group {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	padding-top: 4px;
+}
+
+.wpcpe-radio-group .wpcpe-radio-label {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-weight: 400;
+	cursor: pointer;
+	width: auto;
+	float: none;
+	margin: 0;
+}
+
+.wpcpe-radio-group .wpcpe-radio-label input[type="radio"] {
+	margin: 0;
+}
+
+/* Info notice when per-variation mode is selected */
+.wpcpe-variation-mode-info {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	background: #eff6ff;
+	border: 1px solid #bfdbfe;
+	border-radius: 6px;
+	padding: 10px 14px;
+	margin: 0;
+	font-size: 13px;
+	color: #1e40af;
+}
+
+.wpcpe-variation-mode-info .dashicons {
+	color: #10b981;
+	flex-shrink: 0;
+}
+
+/* Variation panel form fields */
+.wpcpe-var-field {
+	margin-bottom: 8px !important;
+}
+
+/* Variation released notice fits inside the compact variation panel */
+.wpcpe-var-released-notice {
+	margin: 4px 0 8px;
+}
+
+/* Variation release button — same colour as product release */
+.wpcpe-btn-release-variation {
+	background: #10b981 !important;
+	color: #fff !important;
+	border-color: #10b981 !important;
+}
+
+.wpcpe-btn-release-variation:hover {
+	background: #059669 !important;
+	border-color: #059669 !important;
+}
+
+/* === Admin Order Notice === */
+.wpcpe-admin-order-notice {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 10px 14px;
+	background: #fafafa;
+	border: 1px solid #e5e7eb;
+	border-radius: 6px;
+	margin-top: 10px;
+	font-size: 13px;
+}
+
+.wpcpe-admin-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 4px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.wpcpe-admin-badge--released {
+	background: #dcfce7;
+	color: #166534;
+}
+
+.wpcpe-admin-badge--pending {
+	background: #fef3c7;
+	color: #92400e;
+}
+
+/* === Responsive === */
+@media (max-width: 782px) {
+	.wpcpe-wrap {
+		margin: 10px;
+	}
+
+	.wpcpe-settings-header {
+		padding: 16px 20px;
+	}
+
+	.wpcpe-settings-header-inner {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.wpcpe-nav-container {
+		overflow-x: auto;
+	}
+
+	.wpcpe-nav-item {
+		padding: 12px 16px;
+		font-size: 13px;
+	}
+
+	.wpcpe-card {
+		padding: 16px;
+	}
+}
+
+/* === Premium: Pre-Order Price Adjustment === */
+
+.wpcpe-price-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.wpcpe-price-mode-select {
+	min-width: 160px;
+}
+
+.wpcpe-price-value-input {
+	flex-shrink: 0;
+}
+
+.wpcpe-price-preview {
+	font-size: 12px;
+	color: #6b7280;
+	font-style: italic;
+}
+
+.wpcpe-price-preview--discount {
+	color: #166534;
+	font-weight: 600;
+	font-style: normal;
+}
+
+.wpcpe-price-preview--increase {
+	color: #92400e;
+	font-weight: 600;
+	font-style: normal;
+}
+
+/* === Frontend: Inline notices inside .wpcpe-product-notice === */
+
+/* Shared row style: full-width, flex, icon + text aligned */
+
+.wpcpe-slots-notice--low,
+.wpcpe-slots-notice--full,
+.wpcpe-price-badge {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	width: 100%;
+	padding: 4px 8px;
+	border-radius: 4px;
+	font-size: 12px;
+	font-weight: 500;
+	border: 1px solid transparent;
+	margin-top: 4px;
+}
+
+.wpcpe-slots-notice--low {
+	background: #fef3c7;
+	color: #92400e;
+	border-color: #fde68a;
+}
+
+.wpcpe-slots-notice--full {
+	background: #fee2e2;
+	color: #991b1b;
+	border-color: #fecaca;
+}
+
+.wpcpe-slots-notice--available {
+	background: #eff6ff;
+	color: #1e40af;
+	border-color: #bfdbfe;
+}
+
+.wpcpe-price-badge {
+	color: #166534;
+	background: #dcfce7;
+	border-color: #bbf7d0;
+}
+
+/* Discount modifier: green (default) */
+.wpcpe-price-badge.wpcpe-price-badge--discount {
+	color: #166534;
+	background: #dcfce7;
+	border-color: #bbf7d0;
+}
+
+/* Increase modifier: amber */
+.wpcpe-price-badge.wpcpe-price-badge--increase {
+	color: #92400e;
+	background: #fef3c7;
+	border-color: #fde68a;
+}

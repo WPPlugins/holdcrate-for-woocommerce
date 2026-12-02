@@ -1,0 +1,714 @@
+# Copyright (C) 2026 WPClever
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Holdcrate for WooCommerce 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/holdcrate-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T08:29:04+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: holdcrate-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: holdcrate-for-woocommerce.php
+#: includes/class-wpcpe-admin.php:212
+msgid "Holdcrate for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: holdcrate-for-woocommerce.php
+msgid "https://profiles.wordpress.org/wpclever/"
+msgstr ""
+
+#. Description of the plugin
+#: holdcrate-for-woocommerce.php
+#: includes/class-wpcpe-admin.php:215
+msgid "Allow customers to pre-order upcoming products with release date management and automated notifications."
+msgstr ""
+
+#. Author of the plugin
+#: holdcrate-for-woocommerce.php
+msgid "WPClever"
+msgstr ""
+
+#. translators: 1: plugin name, 2: required PHP version, 3: current PHP version
+#: holdcrate-for-woocommerce.php:86
+#, php-format
+msgid "%1$s requires PHP version %2$s or greater. You are running PHP version %3$s."
+msgstr ""
+
+#. translators: 1: plugin name, 2: required WooCommerce version
+#: holdcrate-for-woocommerce.php:106
+#, php-format
+msgid "%1$s requires WooCommerce version %2$s or greater to be installed and active."
+msgstr ""
+
+#: includes/class-wpcpe-account.php:56
+msgid "Pre-Orders"
+msgstr ""
+
+#: includes/class-wpcpe-account.php:72
+msgid "Please log in to view your pre-orders."
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:66
+msgid "Pre-Order (per variation)"
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:69
+msgid "Pre-Order Released"
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:74
+#: includes/class-wpcpe-admin.php:129
+#: includes/class-wpcpe-admin.php:262
+#: includes/class-wpcpe-cart.php:42
+#: includes/class-wpcpe-order.php:177
+#: includes/class-wpcpe-product.php:53
+#: includes/class-wpcpe-product.php:108
+#: includes/class-wpcpe-product.php:592
+#: includes/class-wpcpe-product.php:693
+#: includes/class-wpcpe-product.php:815
+#: templates/admin/settings.php:39
+msgid "Pre-Order"
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:86
+#: includes/class-wpcpe-admin.php:87
+#: includes/class-wpcpe-product.php:400
+msgid "Holdcrate"
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:130
+msgid "Releasing…"
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:131
+msgid "Are you sure you want to release this product now? All pre-order customers will be notified immediately."
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:132
+msgid "Are you sure you want to release this variation now?"
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:133
+msgid "Product released successfully! Customers have been notified."
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:134
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:178
+#: includes/class-wpcpe-admin.php:196
+msgid "Settings"
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:235
+msgid "Pre-Order Products"
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:261
+#: includes/class-wpcpe-product.php:202
+#: includes/class-wpcpe-product.php:571
+#: includes/class-wpcpe-product.php:779
+#: includes/class-wpcpe-product.php:799
+#: templates/admin/settings.php:28
+msgid "Pre-Order Now"
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:263
+msgid "This product is available for pre-order. Expected release: {date}."
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:292
+msgid "All Pre-order Statuses"
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:293
+msgid "Active Pre-orders"
+msgstr ""
+
+#: includes/class-wpcpe-admin.php:294
+msgid "Released Pre-orders"
+msgstr ""
+
+#. translators: %s: formatted release date
+#: includes/class-wpcpe-cart.php:50
+#: includes/class-wpcpe-product.php:631
+#: includes/class-wpcpe-product.php:741
+#, php-format
+msgid "Expected: %s"
+msgstr ""
+
+#: includes/class-wpcpe-cart.php:104
+msgid "<strong>Note:</strong> Your cart contains both pre-order and regular items. Pre-order items will be shipped separately once they become available."
+msgstr ""
+
+#: includes/class-wpcpe-cart.php:148
+msgid "Your order includes pre-order item(s). You will be notified by email when they are available and ready to ship."
+msgstr ""
+
+#: includes/class-wpcpe-email-available.php:23
+msgid "Holdcrate: Product Available"
+msgstr ""
+
+#: includes/class-wpcpe-email-available.php:24
+msgid "Sent to the customer when their pre-ordered product is now available."
+msgstr ""
+
+#: includes/class-wpcpe-email-available.php:29
+msgid "Great news! Your pre-order is ready — Order {order_number}"
+msgstr ""
+
+#: includes/class-wpcpe-email-available.php:30
+msgid "Your Pre-Order is Ready!"
+msgstr ""
+
+#: includes/class-wpcpe-email-available.php:116
+msgid "Your order is now being processed and will ship soon. Thank you for your patience!"
+msgstr ""
+
+#: includes/class-wpcpe-email-confirmed.php:16
+msgid "Holdcrate: Pre-Order Confirmed"
+msgstr ""
+
+#: includes/class-wpcpe-email-confirmed.php:17
+msgid "Sent to the customer when a pre-order is placed."
+msgstr ""
+
+#: includes/class-wpcpe-email-confirmed.php:23
+msgid "Pre-Order Confirmed: {order_number}"
+msgstr ""
+
+#: includes/class-wpcpe-email-confirmed.php:24
+msgid "Your Pre-Order is Confirmed"
+msgstr ""
+
+#: includes/class-wpcpe-email-confirmed.php:110
+msgid "We will notify you as soon as your pre-ordered item is available and ready to ship."
+msgstr ""
+
+#: includes/class-wpcpe-inventory.php:61
+msgid "Sorry, pre-orders for this product are now full."
+msgstr ""
+
+#. translators: %d: number of remaining slots
+#: includes/class-wpcpe-inventory.php:64
+#, php-format
+msgid "Only %d pre-order slot remaining for this product."
+msgid_plural "Only %d pre-order slots remaining for this product."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wpcpe-inventory.php:117
+msgid "Pre-orders are now full for this product."
+msgstr ""
+
+#. translators: %d: remaining slot count
+#: includes/class-wpcpe-inventory.php:128
+#, php-format
+msgid "Only %d pre-order slot remaining!"
+msgid_plural "Only %d pre-order slots remaining!"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: remaining slots, 2: total limit
+#: includes/class-wpcpe-inventory.php:145
+#, php-format
+msgid "%1$d of %2$d pre-order slots available."
+msgstr ""
+
+#. translators: visible label in order item
+#: includes/class-wpcpe-order.php:65
+#: templates/emails/pre-order-confirmed.php:67
+#: templates/myaccount/pre-orders.php:34
+#: templates/myaccount/pre-orders.php:88
+msgid "Expected Release"
+msgstr ""
+
+#: includes/class-wpcpe-order.php:87
+msgid "Order contains pre-order items."
+msgstr ""
+
+#: includes/class-wpcpe-order.php:160
+msgid "Pre-order cancelled."
+msgstr ""
+
+#: includes/class-wpcpe-order.php:180
+msgid "Released & Notified"
+msgstr ""
+
+#: includes/class-wpcpe-order.php:184
+msgid "Awaiting Release"
+msgstr ""
+
+#. translators: %s: discount percentage
+#: includes/class-wpcpe-pricing.php:196
+#, php-format
+msgid "%s%% off for pre-order"
+msgstr ""
+
+#. translators: %s: formatted discount amount
+#: includes/class-wpcpe-pricing.php:202
+#, php-format
+msgid "%s off for pre-order"
+msgstr ""
+
+#. translators: %s: increase percentage
+#: includes/class-wpcpe-pricing.php:208
+#, php-format
+msgid "%s%% pre-order premium"
+msgstr ""
+
+#. translators: %s: formatted surcharge amount
+#: includes/class-wpcpe-pricing.php:214
+#, php-format
+msgid "%s pre-order surcharge"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:115
+msgid "Disable"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:122
+#: includes/class-wpcpe-product.php:126
+msgid "Enable"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:123
+#: includes/class-wpcpe-product.php:125
+msgid "Enable for all variations"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:134
+msgid "Enable per variation"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:146
+#: includes/class-wpcpe-product.php:405
+#: templates/myaccount/pre-orders.php:91
+msgid "Released"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:148
+msgid "To start a new pre-order cycle: set a new future Release Date below and save the product."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:160
+msgid "Pre-order is configured individually for each variation. Expand the Variations tab to set release dates. Button Text and Product Message use the global settings."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:175
+#: includes/class-wpcpe-product.php:423
+#: templates/admin/settings.php:62
+msgid "Release Date"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:181
+msgid "The date and time when the product will be available. Leave empty for no scheduled release."
+msgstr ""
+
+#. translators: 1: current datetime, 2: timezone name
+#: includes/class-wpcpe-product.php:187
+#: includes/class-wpcpe-product.php:431
+#, php-format
+msgid "Current site time: %1$s (%2$s)"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:198
+#: templates/admin/settings.php:22
+msgid "Button Text"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:204
+msgid "Overrides the global button text. Leave empty to use global setting."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:211
+msgid "Product Message"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:214
+#: includes/class-wpcpe-product.php:600
+#: includes/class-wpcpe-product.php:716
+msgid "This product is available for pre-order."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:216
+msgid "Message displayed on the product page. Use {date} as a placeholder for the release date."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:223
+#: includes/class-wpcpe-product.php:456
+msgid "Pre-Order Limit"
+msgstr ""
+
+#. translators: 1: sold count, 2: limit
+#: includes/class-wpcpe-product.php:233
+#, php-format
+msgid "0 = unlimited. Currently %1$d / %2$d pre-orders placed."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:238
+#: includes/class-wpcpe-product.php:470
+msgid "0 = unlimited."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:247
+#: includes/class-wpcpe-product.php:478
+msgid "Pre-Order Price"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:251
+msgid "No adjustment"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:252
+#: includes/class-wpcpe-product.php:481
+msgid "% Discount"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:253
+#: includes/class-wpcpe-product.php:482
+msgid "Fixed Discount"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:254
+#: includes/class-wpcpe-product.php:483
+msgid "% Increase"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:255
+#: includes/class-wpcpe-product.php:484
+msgid "Fixed Increase"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:265
+msgid "Adjust the product price during the pre-order period. Applied at runtime — no data is permanently changed."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:273
+#: includes/class-wpcpe-product.php:442
+msgid "Manual Release"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:278
+#: includes/class-wpcpe-product.php:446
+msgid "Release Now"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:281
+msgid "Immediately release this product and notify all pre-order customers."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:407
+msgid "To start a new pre-order cycle: set a new future Release Date and save."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:417
+msgid "Enable Pre-Order for this variation"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:449
+msgid "Immediately release this variation and notify customers who pre-ordered it."
+msgstr ""
+
+#. translators: 1: sold count, 2: limit
+#: includes/class-wpcpe-product.php:465
+#, php-format
+msgid "0 = unlimited. Currently %1$d / %2$d placed."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:480
+msgid "Inherit / No adjustment"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:613
+#: includes/class-wpcpe-product.php:724
+msgid "TBD"
+msgstr ""
+
+#: includes/class-wpcpe-product.php:826
+#: includes/class-wpcpe-product.php:851
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:831
+msgid "Invalid product ID."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:840
+msgid "Product released successfully. Customers have been notified."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:855
+msgid "Invalid variation ID."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:866
+msgid "Variation released successfully. Customers have been notified."
+msgstr ""
+
+#: includes/class-wpcpe-product.php:935
+msgid "All pre-ordered products have been released and customer notified."
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-wpcpe-product.php:944
+#, php-format
+msgid "Pre-order released for: %s. Other pre-ordered items are still pending."
+msgstr ""
+
+#: includes/class-wpcpe.php:111
+#: includes/class-wpcpe.php:128
+msgctxt "Order status"
+msgid "Pre-Ordered"
+msgstr ""
+
+#. translators: %s: count
+#: includes/class-wpcpe.php:117
+#, php-format
+msgid "Pre-Ordered <span class=\"count\">(%s)</span>"
+msgid_plural "Pre-Ordered <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wpcpe.php:142
+msgid "Every Hour (Holdcrate)"
+msgstr ""
+
+#: templates/admin/settings.php:16
+msgid "Display"
+msgstr ""
+
+#: templates/admin/settings.php:17
+msgid "Control how pre-order products appear to customers."
+msgstr ""
+
+#: templates/admin/settings.php:29
+msgid "Replaces the \"Add to Cart\" button text on pre-order products. Can be overridden per product."
+msgstr ""
+
+#: templates/admin/settings.php:34
+msgid "Badge Text"
+msgstr ""
+
+#: templates/admin/settings.php:40
+msgid "Label shown on the product badge in shop listings and the product page."
+msgstr ""
+
+#: templates/admin/settings.php:45
+msgid "Default Message"
+msgstr ""
+
+#: templates/admin/settings.php:51
+msgid "Message displayed on pre-order product pages. Use "
+msgstr ""
+
+#: templates/admin/settings.php:53
+msgid " as a placeholder for the release date. Can be overridden per product."
+msgstr ""
+
+#: templates/admin/settings.php:63
+msgid "Configure how and when release dates are displayed and processed."
+msgstr ""
+
+#: templates/admin/settings.php:67
+msgid "Show Release Date"
+msgstr ""
+
+#: templates/admin/settings.php:72
+msgid "Display the release date on product pages and in cart."
+msgstr ""
+
+#: templates/admin/settings.php:77
+msgid "Countdown Timer"
+msgstr ""
+
+#: templates/admin/settings.php:82
+msgid "Show a live countdown to the release date on product pages."
+msgstr ""
+
+#: templates/admin/settings.php:84
+msgid "Displays days, hours, minutes, and seconds. Updates in real time via JavaScript."
+msgstr ""
+
+#: templates/admin/settings.php:89
+msgid "Date Format"
+msgstr ""
+
+#. translators: 1: PHP date format documentation URL, 2: current formatted time
+#: templates/admin/settings.php:99
+#, php-format
+msgid "PHP <a href=\"%1$s\" target=\"_blank\">date format</a>. Example: <code>F j, Y</code> → %2$s"
+msgstr ""
+
+#: templates/admin/settings.php:109
+msgid "Auto-Release"
+msgstr ""
+
+#: templates/admin/settings.php:114
+msgid "Automatically release products and notify customers when the release date is reached (via WP-Cron, runs hourly)."
+msgstr ""
+
+#: templates/admin/settings.php:123
+msgid "Notifications"
+msgstr ""
+
+#: templates/admin/settings.php:124
+msgid "Configure email notifications for pre-order events."
+msgstr ""
+
+#: templates/admin/settings.php:128
+msgid "Admin Notification"
+msgstr ""
+
+#: templates/admin/settings.php:133
+msgid "Send a notification to the admin when a new pre-order is placed."
+msgstr ""
+
+#: templates/admin/settings.php:138
+msgid "Email Templates"
+msgstr ""
+
+#: templates/admin/settings.php:142
+msgid "Manage Email Templates →"
+msgstr ""
+
+#: templates/admin/settings.php:146
+msgid "Customize the \"Pre-Order Confirmed\" and \"Product Available\" email templates in WooCommerce → Settings → Emails."
+msgstr ""
+
+#: templates/admin/settings.php:154
+msgid "Save Settings"
+msgstr ""
+
+#. translators: %s: customer first name
+#: templates/emails/plain/pre-order-available.php:20
+#: templates/emails/plain/pre-order-confirmed.php:17
+#: templates/emails/pre-order-available.php:27
+#: templates/emails/pre-order-confirmed.php:49
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#: templates/emails/plain/pre-order-available.php:24
+msgid "Great news! Your pre-ordered product is now available and your order is being processed."
+msgstr ""
+
+#. translators: %s: product name
+#: templates/emails/plain/pre-order-available.php:30
+#, php-format
+msgid "Product: %s"
+msgstr ""
+
+#. translators: %s: order number
+#: templates/emails/plain/pre-order-available.php:38
+#: templates/emails/plain/pre-order-confirmed.php:25
+#, php-format
+msgid "Order: #%s"
+msgstr ""
+
+#: templates/emails/plain/pre-order-confirmed.php:21
+msgid "Thank you for your pre-order! We've received your order and it's confirmed."
+msgstr ""
+
+#: templates/emails/pre-order-available.php:34
+msgid "Great news! The product you pre-ordered is now available and your order is being processed. We'll ship it to you as soon as possible."
+msgstr ""
+
+#: templates/emails/pre-order-available.php:41
+msgid "Now Available:"
+msgstr ""
+
+#. translators: %s: order number
+#: templates/emails/pre-order-available.php:52
+#, php-format
+msgid "Order: %s"
+msgstr ""
+
+#: templates/emails/pre-order-available.php:61
+#: templates/emails/pre-order-confirmed.php:96
+msgid "View Your Order"
+msgstr ""
+
+#: templates/emails/pre-order-confirmed.php:35
+#: templates/myaccount/pre-orders.php:59
+msgid "TBA"
+msgstr ""
+
+#: templates/emails/pre-order-confirmed.php:56
+msgid "Thank you for your pre-order! We've received your order and it's confirmed. Your pre-ordered item(s) will be shipped as soon as they become available, and we'll send you an email notification right away."
+msgstr ""
+
+#: templates/emails/pre-order-confirmed.php:61
+msgid "Pre-Ordered Items"
+msgstr ""
+
+#: templates/emails/pre-order-confirmed.php:65
+msgid "Product"
+msgstr ""
+
+#: templates/emails/pre-order-confirmed.php:66
+msgid "Qty"
+msgstr ""
+
+#. translators: %s: order number
+#: templates/emails/pre-order-confirmed.php:87
+#, php-format
+msgid "Your order number is: %s"
+msgstr ""
+
+#: templates/myaccount/pre-orders.php:11
+msgid "My Pre-Orders"
+msgstr ""
+
+#: templates/myaccount/pre-orders.php:16
+msgid "Browse Products"
+msgstr ""
+
+#: templates/myaccount/pre-orders.php:18
+msgid "No pre-orders found."
+msgstr ""
+
+#: templates/myaccount/pre-orders.php:25
+#: templates/myaccount/pre-orders.php:62
+msgid "Order"
+msgstr ""
+
+#: templates/myaccount/pre-orders.php:28
+#: templates/myaccount/pre-orders.php:67
+msgid "Date"
+msgstr ""
+
+#: templates/myaccount/pre-orders.php:31
+#: templates/myaccount/pre-orders.php:70
+msgid "Items"
+msgstr ""
+
+#: templates/myaccount/pre-orders.php:37
+#: templates/myaccount/pre-orders.php:97
+msgid "Total"
+msgstr ""
+
+#: templates/myaccount/pre-orders.php:40
+msgid "Actions"
+msgstr ""
+
+#. translators: %d: number of other items
+#: templates/myaccount/pre-orders.php:81
+#, php-format
+msgid " and %d more"
+msgid_plural " and %d more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/myaccount/pre-orders.php:102
+msgid "View"
+msgstr ""
